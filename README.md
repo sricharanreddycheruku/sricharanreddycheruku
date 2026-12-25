@@ -1,24 +1,29 @@
 ### Hi, I'm Sri Charan
 
-B.Tech in Data Science and AI at IIIT Bangalore (2024 to 2028). I work on ML systems and backend code, and I contribute to open source in Go and Python.
+I'm a B.Tech student in Data Science and AI at IIIT Bangalore (2024 to 2028). I build ML systems and backend tools, and I fix bugs in open source projects.
 
 **Projects**
 
-- [Inji Interoperability Playground](https://github.com/car-ui/Inji-Interop-Playground): 1st place of 787 teams at MOSIP Decode 2026. Sends one verifiable credential through Inji and walt.id issuers, wallets and verifiers and decodes every message in between.
-- [Tiny Aya hallucination guard](https://github.com/sricharanreddycheruku/tiny-aya-hallucination-guard): retrieval QA in English, Telugu, Bengali and Swahili that abstains when it is likely wrong. Wrong answers delivered went from 48.6% to 6.6% on a held-out TyDiQA set.
-- [Deepfake face detection](https://github.com/sricharanreddycheruku/lowfps-deepfake): an 8-model ConvNeXt, Swin and MaxViT ensemble trained to hold up on degraded images, 0.908 out-of-fold ROC-AUC. Built for the Synergy '26 Deepfake ML Hackathon.
-- [Thermal-aware CPU-GPU scheduler](https://github.com/sricharanreddycheruku/thermal-aware-rl-scheduler): a Maskable PPO agent in a simulated CPU-GPU system with heat and deadlines. Completes 2.6x the jobs of FCFS and 2x EDF.
-- [ML Failure Lab](https://github.com/sricharanreddycheruku/ml-failure-lab): small runnable examples of ML results that look right but aren't, each with a fix and a test. Contributions welcome.
+- [Inji Interoperability Playground](https://github.com/car-ui/Inji-Interop-Playground): won MOSIP Decode 2026, 1st of 787 teams, USD 2,000. Digital ID wallets from different vendors often fail to work together. This tool sends one credential through an issuer, a wallet and a verifier, and shows which step broke. Built in a team of 4. [Live demo](https://inji-interop-playground.onrender.com)
+- [ML Failure Lab](https://github.com/sricharanreddycheruku/ml-failure-lab): 25 small bugs that make ML scores look better than they are, each with a fix and a test. I started it and maintain it, and more than 25 other people have had pull requests merged. Try it with `pip install ml-failure-lab`.
+- [repose](https://github.com/sricharanreddycheruku/repose-track-c): turns one photo of a person into a 3D model that can be moved into new poses, with no training. On 34 photos in 16 poses each, clothing points that sink into the body fell from 22.7% with the standard tool (8.4% with its best variant) to 0.02%. Built in a team of 2. [Report](https://github.com/sricharanreddycheruku/repose-track-c/blob/main/report/main.pdf)
+- [Tiny Aya hallucination guard](https://github.com/sricharanreddycheruku/tiny-aya-hallucination-guard): question answering in English, Telugu, Bengali and Swahili that says nothing when it is probably wrong. On 1,721 unseen questions, wrong answers fell from 48.6% to 6.6%. The cost is that it answers only 46% of them. Built in a team of 3.
+- [Deepfake face detection](https://github.com/sricharanreddycheruku/lowfps-deepfake): 8 models voting on whether a face is fake. 0.908 ROC-AUC in cross-validation on 7,000 faces, and 0.902 on the worst of 22 kinds of image damage. Built in a team of 3.
+- [Sangha Bol](https://github.com/sricharanreddycheruku/sangha-bol): women's savings groups say their monthly meeting out loud in Telugu, Hindi or English, and it writes the account books and reads each line back. Not yet tested with real groups. Built in a team of 3. [Live app](https://sangha-bol-live.onrender.com)
 
 **Open source**
 
-44 merged pull requests in 31 projects, including urfave/cli, go-chi/chi, rs/zerolog, rollup/plugins, agronholm/anyio, tox-dev/filelock and tox-dev/platformdirs.
+[45+ merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asricharanreddycheruku+-user%3Asricharanreddycheruku&type=pullrequests) in more than 30 projects, mostly bug fixes with tests. A few of them:
 
-**Other**
+- [prometheus/client_golang](https://github.com/prometheus/client_golang/pull/2171): a stuck Graphite server could block a metrics push forever
+- [urfave/cli](https://github.com/urfave/cli/pull/2467): `--enabled=` with an empty value turned the flag on
+- [go-chi/chi](https://github.com/go-chi/chi/pull/1213): copying an empty body sent a 200 before the handler could choose a status
+- [rs/zerolog](https://github.com/rs/zerolog/pull/817): large sampling rates crashed logging on 32-bit systems
 
-- 1st place, MOSIP Decode 2026 (USD 2,000)
+**Also**
+
+- Research intern at IIIT Bangalore, summer 2026: mapped land cover in Chennai for 2010 and 2025 from Landsat images
 - National Semi-finalist, Flipkart GRiD 8.0
 - Top 50 finalist, AI for Bharat Hackathon 2026
-- Research intern at IIIT Bangalore, land cover mapping of Chennai in Google Earth Engine
 
-Open to ML and software engineering internships. [LinkedIn](https://www.linkedin.com/in/sri-charan-reddy-cheruku-a15850333/)
+I'm looking for ML and software engineering internships. [LinkedIn](https://www.linkedin.com/in/sri-charan-reddy-cheruku-a15850333/) or [email](mailto:cherukusricharanreddy@gmail.com)
